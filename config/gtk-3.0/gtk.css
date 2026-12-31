@@ -1,0 +1,88 @@
+/* Matugen Dynamic GTK3 Colors */
+/* Applied to Thunar, and all GTK3 apps */
+
+@define-color theme_bg_color #0e1513;
+@define-color theme_fg_color #dde4e1;
+@define-color theme_base_color #0e1513;
+@define-color theme_text_color #dde4e1;
+@define-color theme_selected_bg_color #82d5c8;
+@define-color theme_selected_fg_color #003731;
+@define-color theme_tooltip_bg_color #1a211f;
+@define-color theme_tooltip_fg_color #dde4e1;
+@define-color theme_unfocused_bg_color #0e1513;
+@define-color theme_unfocused_fg_color #bec9c6;
+
+/* Sidebar */
+.sidebar, .sidebar .view, placessidebar, placessidebar .view {
+    background-color: #1a211f;
+    color: #dde4e1;
+}
+
+.sidebar row:selected, placessidebar row:selected {
+    background-color: #82d5c8;
+    color: #003731;
+}
+
+/* Main content */
+.view, treeview, iconview {
+    background-color: #0e1513;
+    color: #dde4e1;
+}
+
+.view:selected, treeview row:selected, iconview:selected {
+    background-color: #82d5c8;
+    color: #003731;
+}
+
+/* Toolbar / Headerbar */
+headerbar, .titlebar, toolbar {
+    background-color: #1a211f;
+    color: #dde4e1;
+}
+
+/* Pathbar / Breadcrumbs */
+.path-bar button, .linked button {
+    color: #dde4e1;
+}
+
+.path-bar button:checked, .linked button:checked {
+    background-color: #005048;
+    color: #9ef2e4;
+}
+
+/* Scrollbar */
+scrollbar slider {
+    background-color: #899390;
+    border-radius: 10px;
+}
+
+scrollbar slider:hover {
+    background-color: #82d5c8;
+}
+
+/* Statusbar */
+statusbar {
+    background-color: #1a211f;
+    color: #bec9c6;
+}
+
+/* Context Menu */
+menu, popover, .popup {
+    background-color: #1a211f;
+    color: #dde4e1;
+    border: 1px solid #3f4947;
+}
+
+menu menuitem:hover, popover modelbutton:hover {
+    background-color: #82d5c8;
+    color: #003731;
+}
+
+/* Buttons */
+button {
+    color: #dde4e1;
+}
+
+button:hover {
+    background-color: alpha(#82d5c8, 0.12);
+}

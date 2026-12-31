@@ -1,0 +1,33 @@
+{
+    "camera": {
+        "device": "/dev/video0"
+    },
+    "focus": {
+        "shape": "circle",
+        "zone_mode": "small_sharp",
+        "size": 850
+    },
+    "blur": {
+        "intensity": "medium",
+        "smoothing": "medium"
+    },
+    "security": {
+        "multi_face": true
+    },
+    "boss_mode": {
+        "enabled": true,
+        "grace_seconds": 3,
+        "notify": true
+    },
+    "reading_mode": {
+        "enabled": false,
+        "strip_height": 120
+    },
+    "hotkeys": {
+        "toggle_gazeguard": "ctrl+shift+g",
+        "emergency_unblur": "ctrl+shift+space",
+        "pause_10m": "ctrl+shift+p",
+        "toggle_reading_mode": "ctrl+shift+r",
+        "toggle_boss_mode": "ctrl+shift+b"
+    }
+}

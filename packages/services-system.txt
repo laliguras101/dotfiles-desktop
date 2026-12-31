@@ -1,0 +1,8 @@
+NetworkManager.service
+bluetooth.service
+cosmic-greeter.service
+fstrim.timer
+power-profiles-daemon.service
+systemd-timesyncd.service
+ufw.service
+valkey.service

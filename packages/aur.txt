@@ -1,0 +1,7 @@
+brave-bin
+firebase-tools
+jdk
+jflap
+onlyoffice-bin
+teams-for-linux-bin
+waybar-module-music-git

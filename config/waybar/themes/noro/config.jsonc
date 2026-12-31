@@ -1,0 +1,136 @@
+// ──────────────────────────────────────────────
+//   Waybar Configuration — Noro Theme (Exact Match)
+// ──────────────────────────────────────────────
+{
+    "layer": "top",
+    "position": "top",
+    "height": 40,
+    "spacing": 0,
+    "margin-top": 8,
+    "margin-left": 15,
+    "margin-right": 15,
+
+    "modules-left": [
+        "clock",
+        "custom/user",
+        "custom/gazeguard-start",
+        "custom/gazeguard-pause",
+        "custom/gazeguard-kill"
+    ],
+    "modules-center": [
+        "hyprland/workspaces",
+        "backlight",
+        "pulseaudio",
+        "custom/music"
+    ],
+    "modules-right": [
+        "battery",
+        "network",
+        "bluetooth",
+        "custom/power"
+    ],
+
+    "clock": {
+        "format": "{:%H:%M}",
+        "tooltip": false
+    },
+
+    "custom/user": {
+        "exec": "whoami",
+        "format": "{}",
+        "interval": "once",
+        "tooltip": false
+    },
+
+    "hyprland/workspaces": {
+        "format": "{icon}",
+        "format-icons": {
+            "active": "󰮯",
+            "default": "󰊠",
+            "empty": "󰊠"
+        },
+        "persistent-workspaces": {
+            "*": 5
+        }
+    },
+
+    "backlight": {
+        "device": "intel_backlight",
+        "format": "{icon} {percent}%",
+        "format-icons": ["󰃞", "󰃟", "󰃠"],
+        "tooltip": false
+    },
+
+    "pulseaudio": {
+        "format": "{icon} {volume}%",
+        "format-icons": {
+            "default": ["󰕿", "󰖀", "󰕾"]
+        },
+        "scroll-step": 5,
+        "max-volume": 150,
+        "tooltip": false
+    },
+    "custom/music":{
+        "format": "{}",
+        "return-type": "json",
+        "exec": "waybar-module-music"
+    },
+    "battery": {
+        "format": "{capacity}% {icon}",
+        "format-charging": "{capacity}% 󱐋",
+        "format-plugged": "{capacity}% 󱐋",
+        "format-icons": ["󰂎", "󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"],
+        "tooltip": false,
+        "interval": 30
+    },
+
+    "network": {
+        "format-wifi": "󰤨",
+        "format-ethernet": "󰈀",
+        "format-disconnected": "󰤭",
+        "on-click": "~/.config/waybar/scripts/wifi-menu.sh",
+        "tooltip": false
+    },
+
+    "bluetooth": {
+        "format": "󰂯",
+        "on-click": "~/.config/waybar/scripts/bluetooth-menu.sh",
+        "tooltip": false
+    },
+
+    "custom/power": {
+        "format": "⏻",
+        "on-click": "~/.config/waybar/scripts/power-menu.sh",
+        "tooltip": false
+    },
+
+    "custom/gazeguard-start": {
+        "format": "{}",
+        "exec": "~/.config/waybar/scripts/gazeguard-ctl.py status-start",
+        "return-type": "json",
+        "interval": 2,
+        "signal": 11,
+        "on-click": "~/.config/waybar/scripts/gazeguard-ctl.py start",
+        "tooltip": true
+    },
+
+    "custom/gazeguard-pause": {
+        "format": "{}",
+        "exec": "~/.config/waybar/scripts/gazeguard-ctl.py status-pause",
+        "return-type": "json",
+        "interval": 2,
+        "signal": 11,
+        "on-click": "~/.config/waybar/scripts/gazeguard-ctl.py pause",
+        "tooltip": true
+    },
+
+    "custom/gazeguard-kill": {
+        "format": "{}",
+        "exec": "~/.config/waybar/scripts/gazeguard-ctl.py status-kill",
+        "return-type": "json",
+        "interval": 2,
+        "signal": 11,
+        "on-click": "~/.config/waybar/scripts/gazeguard-ctl.py kill",
+        "tooltip": true
+    }
+}

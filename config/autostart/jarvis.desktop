@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Jarvis
+Comment=AI desktop companion
+Exec="/home/undertaker86/Applications/Jarvis.AppImage"
+Icon=jarvis
+Terminal=false
+X-GNOME-Autostart-enabled=true

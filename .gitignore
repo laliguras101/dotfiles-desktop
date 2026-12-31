@@ -1,0 +1,16 @@
+# Local backups & temporary files
+*.bak
+*.tmp
+*.tmp.*
+__pycache__/
+*.pyc
+.DS_Store
+
+# Never commit secrets or credentials
+.git-credentials
+.ssh/
+*.key
+*.pem
+id_rsa*
+id_ed25519*
+service.json

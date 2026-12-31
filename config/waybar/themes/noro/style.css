@@ -1,0 +1,178 @@
+/* ──────────────────────────────────────────────
+ *   Waybar – Noro Theme (Dynamic Colors)
+ * ────────────────────────────────────────────── */
+
+@import "/home/undertaker86/.config/waybar/colors.css";
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.6; }
+    100% { opacity: 1; }
+}
+
+* {
+    font-family: "JetBrainsMono Nerd Font", "Inter", sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    min-height: 0;
+}
+
+window#waybar {
+    background: transparent;
+}
+
+/* ── Grouping Strategy ── */
+#clock, #custom-user,
+#workspaces, #backlight, #pulseaudio,
+#battery, #network, #bluetooth, #custom-power,
+#custom-gazeguard-start, #custom-gazeguard-pause, #custom-gazeguard-kill {
+    background: @surface; /* DYNAMIC: Based on wallpaper */
+    color: @on_surface;    /* DYNAMIC: Based on wallpaper */
+    padding: 4px 12px;
+    margin: 6px 0;
+}
+
+/* --- Left Group [Clock | User] --- */
+#clock {
+    border-radius: 12px 0 0 12px;
+    margin-left: 10px;
+    padding-right: 15px;
+}
+#custom-user {
+    border-radius: 0 12px 12px 0;
+    margin-right: 30px; 
+    background: @primary; /* DYNAMIC */
+    color: @on_primary;    /* DYNAMIC */
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+/* --- Center Group [Workspaces | Bright | Vol] --- */
+#workspaces {
+    border-radius: 12px 0 0 12px;
+    padding-left: 15px;
+    padding-right: 10px;
+}
+#backlight {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+#pulseaudio {
+    border-radius: 0 12px 12px 0;
+    padding-left: 10px;
+    padding-right: 15px;
+}
+
+/* --- Right Group [Bat | Wifi | BT | Power] --- */
+#battery {
+    border-radius: 12px 0 0 12px;
+    margin-left: 30px;
+    padding-left: 15px;
+}
+#network, #bluetooth {
+    padding-left: 8px;
+    padding-right: 8px;
+}
+#custom-power {
+    border-radius: 0 12px 12px 0;
+    padding-left: 10px;
+    padding-right: 15px;
+    color: @error; /* DYNAMIC */
+}
+
+/* --- Hover & Active --- */
+#workspaces button {
+    color: @on_surface_variant;
+    padding: 0 4px;
+}
+#workspaces button.active {
+    color: @primary;
+}
+#workspaces button:hover {
+    color: @secondary;
+}
+
+#battery.charging {
+    color: #a6e3a1; /* Greenish */
+    animation: pulse 1.5s infinite;
+}
+
+#network:hover, #bluetooth:hover, #custom-power:hover {
+    color: @primary;
+}
+
+/* --- GazeGuard Island [Start | Pause | Kill] --- */
+#custom-gazeguard-start {
+    border-radius: 12px 0 0 12px;
+    padding-left: 14px;
+    padding-right: 8px;
+    margin-left: 10px;
+}
+
+#custom-gazeguard-start.running {
+    color: @primary;
+}
+
+#custom-gazeguard-start.stopped {
+    color: @on_surface_variant;
+}
+
+#custom-gazeguard-pause {
+    border-radius: 0;
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+#custom-gazeguard-pause.paused {
+    color: @tertiary;
+    animation: pulse 1.5s infinite;
+}
+
+#custom-gazeguard-pause.stopped {
+    color: @on_surface_variant;
+}
+
+#custom-gazeguard-kill {
+    border-radius: 0 12px 12px 0;
+    padding-left: 8px;
+    padding-right: 14px;
+}
+
+#custom-gazeguard-kill.running {
+    color: @error;
+}
+
+#custom-gazeguard-kill.stopped {
+    color: @on_surface_variant;
+}
+
+#custom-gazeguard-start:hover {
+    color: @primary;
+}
+
+#custom-gazeguard-pause:hover {
+    color: @tertiary;
+}
+
+#custom-gazeguard-kill:hover {
+    color: @error;
+}
+#custom-music {
+    border-radius: 0;
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+#custom-music.playing {
+  color: #a6e3a1;
+  background: #1e1e2e;
+}
+
+#custom-music.paused {
+  color: #f9e2af;
+  background: #1e1e2e;
+}
+
+#custom-music.stopped {
+  color: #6c7086;
+  background: #1e1e2e;
+}

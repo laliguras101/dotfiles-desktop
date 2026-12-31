@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Jarvis
+Comment=AI desktop companion
+Exec="/home/undertaker86/Applications/Jarvis.AppImage" %U
+Terminal=false
+Categories=Utility;

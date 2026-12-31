@@ -1,0 +1,5 @@
+music_dirs = ["/home/undertaker86/Music"]
+theme = "midnight"
+resume = true
+visualizer_bars = 56
+volume_step = 0.05
